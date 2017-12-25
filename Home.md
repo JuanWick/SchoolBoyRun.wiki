@@ -2,3 +2,6 @@ Welcome to the projet_android wiki!
 
 Creation clé ssh :
 https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
+
+Ajout clé ssh github : 
+https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
