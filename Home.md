@@ -5,3 +5,6 @@ https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-s
 
 Ajout clé ssh github : 
 https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
+
+Emulateur Android pour win10 avec support hyper-V : 
+https://www.visualstudio.com/fr/vs/msft-android-emulator/
