@@ -9,5 +9,5 @@ https://help.github.com/articles/adding-a-new-ssh-key-to-your-github-account/
 Emulateur Android pour win10 avec support hyper-V : 
 https://www.visualstudio.com/fr/vs/msft-android-emulator/
 
-Android Architecure :
+Android Architecture :
 https://blog.smartlogic.io/2013-07-09-organizing-your-android-development-code-structure/
