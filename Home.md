@@ -11,3 +11,6 @@ https://www.visualstudio.com/fr/vs/msft-android-emulator/
 
 Android Architecture :
 https://blog.smartlogic.io/2013-07-09-organizing-your-android-development-code-structure/
+
+Realm : 
+https://dzone.com/articles/realm-practical-use-in-android
