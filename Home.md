@@ -14,3 +14,6 @@ https://blog.smartlogic.io/2013-07-09-organizing-your-android-development-code-s
 
 Realm : 
 https://dzone.com/articles/realm-practical-use-in-android
+
+ButterKnife :
+http://jakewharton.github.io/butterknife/
